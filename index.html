@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Name – IT Portfolio</title>
+  <title>Prasad Rangapu – IT Portfolio</title>
   <meta name="description" content="Portfolio website for an IT student – projects, skills, experience, and contact." />
-  <meta property="og:title" content="Your Name – IT Portfolio" />
+  <meta property="og:title" content="Prasad Rangapu – IT Portfolio" />
   <meta property="og:description" content="Projects, skills, experience, and contact." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#0ea5e9" />
@@ -143,8 +143,8 @@
           clean UI, and learning by shipping. Open to internships and freelance gigs.
         </p>
         <div class="badges" aria-label="Highlights">
-          <!-- <span class="badge">Java • Spring Boot</span> -->
           <span class="badge">React • TypeScript</span>
+          <span class="badge">Node.js • Express</span>
           <span class="badge">SQL • MySQL</span>
           <span class="badge">DSA • LeetCode</span>
         </div>
@@ -163,7 +163,7 @@
           </div>
           <div>
             <div class="note">Email</div>
-            <div><a href="mailto:you@example.com">rangapuprasad1234@gmail.com</a></div>
+            <div><a href="mailto:rangapuprasad1234@gmail.com">rangapuprasad1234@gmail.com</a></div>
           </div>
           <div>
             <div class="note">GitHub</div>
@@ -185,7 +185,6 @@
         <div class="filters" role="tablist" aria-label="Project filters">
           <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
           <button class="filter" data-filter="web" role="tab">Web</button>
-          <button class="filter" data-filter="ml" role="tab">ML</button>
           <button class="filter" data-filter="systems" role="tab">Systems</button>
         </div>
       </div>
@@ -223,7 +222,6 @@
           <label class="sr-only" for="message">Message</label>
           <textarea id="message" name="message" placeholder="Say hello…" rows="4" style="grid-column:1/-1;padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text)" required></textarea>
           <button type="submit" class="btn" style="grid-column:1/-1">Send</button>
-          <!-- <p class="note" style="grid-column:1/-1">This uses a <span class="mono">mailto:</span> link by default. Swap in a real backend or service like Formspree later.</p> -->
         </form>
       </div>
     </section>
@@ -234,7 +232,7 @@
       <div>© <span id="year"></span> Prasad Rangapu</div>
       <div class="row" style="gap:12px">
         <a href="https://github.com/Prasad-Rangapu" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
-        <a href="https://www.linkedin.com/in/prasad-rangapu-1b62992aa/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BUPyWJNQTRsqRW%2BeXtdgoHw%3D%3D" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/prasad-rangapu" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
         <a href="#top">Back to top ↑</a>
       </div>
     </div>
@@ -244,35 +242,39 @@
   <script>
     // ---------- Editable Data (just update these objects!) ----------
     const DATA = {
-      resumeUrl: 'Resume.pdf', // Put your resume file in same folder
-      skills: ['Java','AI','REST APIs','React','TypeScript','HTML','CSS','Tailwind','Node.js','Express','MongoDB','MySQL','Git','Linux','Data Structures','Algorithms','Problem Solving','OOP'],
+      resumeUrl: 'Resume.pdf', 
+      skills: ['Java','AI','REST APIs','React','TypeScript','HTML','CSS','Tailwind','Node.js','Express','PostgreSQL','Redis','Zod','MongoDB','MySQL','Git','Linux','Data Structures','Algorithms','OOP'],
       projects: [
+        {
+          title:'Aegis-Vault: Enterprise Security API Gateway',
+          blurb:'Engineered a robust API Gateway featuring SHA-256 hashed authentication, Redis rate limiting, AES-256-GCM encryption, heuristic vulnerability scanning, and strict Zod payload sanitization.',
+          image:'https://picsum.photos/seed/security/640/360',
+          tags:['systems','web','TypeScript','Node.js','Redis','Express','PostgreSQL','Zod'],
+          links: {} // No links added yet
+        },
         {
           title:'JINX',
           blurb:'A modern full‑stack platform for creating, sharing, and managing blog posts with user authentication and rich editor features.',
           image:'https://picsum.photos/seed/campus/640/360',
-          tags:['web','Express','node','Mysql'],
+          tags:['web','Express','Node.js','MySQL'],
           links:{live:'https://prasad-rangapu.github.io/JINX',code:'https://github.com/Prasad-Rangapu/JINX'}
         },
         {
           title:'CelebrateMate',
           blurb:'A smart platform to organize, track, and manage events with automated reminders and collaborative features.',
           image:'https://picsum.photos/seed/algovis/640/360',
-          tags:['web','typescript','Tailwind','Node.js','Express'],
+          tags:['web','TypeScript','Tailwind','Node.js','Express'],
           links:{code:'https://github.com/Prasad-Rangapu/CelebrateMate'}
-        },
-        
+        }
       ],
       timeline: [
-        { title:'B.Tech in Information Technology', where:'andhra University', when:'2023 – 20267', details:'CGPA 8.60 • Courses: DS, Algorithms, DBMS, OS, Networks, SE, AI,Java,OOP,CPP,Cloud Computing,OOSE' },
-        { title:'Fullstack Intern', where:'Innovate Intern (Remote)', when:'May – Jul 2024', details:'Built CelebrateMate, a platform for event management.' },
-       
+        { title:'Research Intern', where:'IIIT Sri City', when:'May 2026 – Jul 2026', details:'Architected and implemented a Pairing-Free Ciphertext-Policy Attribute-Based Encryption (CP-ABE) scheme, successfully reducing computational overhead by 86%.' },
+        { title:'Fullstack Intern', where:'Innovate Intern (Remote)', when:'May 2024 – Jul 2024', details:'Built CelebrateMate, a platform for event management with backend scheduling systems for personalized reminders.' },
+        { title:'B.Tech in Information Technology', where:'Andhra University', when:'2023 – 2027', details:'CGPA 8.53 • Courses: DS, Algorithms, DBMS, OS, Networks, SE, Cryptography, Machine Learning, Cloud Computing, OOP' }
       ],
       achievements: [
-        { title:'LeetCode 30+ problems', detail:'Streak 60 days; focus on graphs & DP.' },
-        { title:'CelebrateMate', detail:'Modern application for event celebration management.' },
-        
-
+        { title:'LeetCode 100+ problems', detail:'Focus on Trees, Graphs, & Linked Lists.' },
+        { title:'CelebrateMate', detail:'Developed a full-stack modern application for event management.' }
       ],
     };
 
@@ -365,7 +367,7 @@
       const q = search.value.trim().toLowerCase();
       const filtered = DATA.projects.filter(p => {
         const matchesFilter = activeFilter==='all' || (p.tags||[]).includes(activeFilter);
-        const matchesQuery = !q || p.title.toLowerCase().includes(q) || (p.blurb?.toLowerCase().includes(q)) || (p.tags||[]).some(t=>t.includes(q));
+        const matchesQuery = !q || p.title.toLowerCase().includes(q) || (p.blurb?.toLowerCase().includes(q)) || (p.tags||[]).some(t=>t.toLowerCase().includes(q));
         return matchesFilter && matchesQuery;
       });
       renderProjects(filtered);
